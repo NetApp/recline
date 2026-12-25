@@ -24,9 +24,9 @@ from recline.formatters.output_formatter import OutputFormatter
 
 class TableFormat(OutputFormatter):
     """A TableFormat object can be used as the return type for a CLI command. When
-    specified, the returned value from the CLI command is assumed to be an interable
+    specified, the returned value from the CLI command is assumed to be an iterable
     of dictionary-like objects. All of the objects are assumed to be homogeneous
-    with respsect to their keys. It will print out a table representing the data.
+    with respect to their keys. It will print out a table representing the data.
     """
 
     def format_output(self, results):
