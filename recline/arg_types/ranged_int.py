@@ -18,7 +18,7 @@ from recline.arg_types.recline_type_error import ReclineTypeError
 
 
 class RangedInt(ReclineType):
-    """The RangedInt type allows a parameter which is an into to be constrained
+    """The RangedInt type allows a parameter which is an int to be constrained
     in which values are in the valid range.
     """
 
@@ -32,17 +32,17 @@ class RangedInt(ReclineType):
 
         Prior to being passed to your command, the arguments of this type will
         be validated according to the parameters specified. For example, if a
-        minimum is given, then the argument must be less than the minimum before
+        minimum is given, then the argument must not be less than the minimum before
         your command will be called with it.
 
         Args:
             name: This is the name of the parameter and is required for building
                 the help text of the command.
             min: If provided, the user-supplied argument will be validated to be
-                and integer >= this value.
+                an integer >= this value.
                 argument will be enforced.
             max: If provided, the user-supplied argument will be validated to be
-                and integer <= this value.
+                an integer <= this value.
         """
 
         min_val = min

@@ -29,7 +29,7 @@ class CommandBackgrounded(Exception):
 
 
 class CommandCancelled(Exception):
-    """When a command is cancelled, this is exception is raised to signal the shell"""
+    """When a command is cancelled, this exception is raised to signal the shell"""
 
     def __init__(self, job_pid, *args, **kwargs):
         self.job_pid = job_pid
@@ -138,7 +138,7 @@ def set_terminal_echo(enabled=True):
     try:
         import termios
     except ImportError:
-        # must be a Windows system. There's no terios module there, so there's
+        # must be a Windows system. There's no termios module there, so there's
         # nothing we can do here
         yield
         return
